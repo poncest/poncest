@@ -1,8 +1,10 @@
 ![Steven Ponce - Data Visualization](https://raw.githubusercontent.com/poncest/poncest/main/icons/banner_04.png)
 
-<div align="center">
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/stevenponce/) [![X](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](https://x.com/sponce1) [![Bluesky](https://img.shields.io/badge/Bluesky-0285FF?style=flat&logo=bluesky&logoColor=white)](https://bsky.app/profile/sponce1.bsky.social) [![Website](https://img.shields.io/badge/Website-4285F4?style=flat&logo=google-chrome&logoColor=white)](https://stevenponce.netlify.app/)
-</div>
+<p align="center">
+
+<a href="https://www.linkedin.com/in/stevenponce/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a> <a href="https://x.com/sponce1"><img src="https://img.shields.io/badge/X-000000?style=flat&amp;logo=x&amp;logoColor=white" alt="X"/></a> <a href="https://bsky.app/profile/sponce1.bsky.social"><img src="https://img.shields.io/badge/Bluesky-0285FF?style=flat&amp;logo=bluesky&amp;logoColor=white" alt="Bluesky"/></a> <a href="https://stevenponce.netlify.app/"><img src="https://img.shields.io/badge/Website-4285F4?style=flat&amp;logo=google-chrome&amp;logoColor=white" alt="Website"/></a>
+
+</p>
 
 ------------------------------------------------------------------------
 
