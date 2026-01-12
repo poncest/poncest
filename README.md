@@ -1,8 +1,8 @@
 ![Steven Ponce - Data Visualization](https://raw.githubusercontent.com/poncest/poncest/main/icons/banner_04.png)
 
-::: {align="center"}
+<div align="center">
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/stevenponce/) [![X](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](https://x.com/sponce1) [![Bluesky](https://img.shields.io/badge/Bluesky-0285FF?style=flat&logo=bluesky&logoColor=white)](https://bsky.app/profile/sponce1.bsky.social) [![Website](https://img.shields.io/badge/Website-4285F4?style=flat&logo=google-chrome&logoColor=white)](https://stevenponce.netlify.app/)
-:::
+</div>
 
 ------------------------------------------------------------------------
 
