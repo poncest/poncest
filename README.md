@@ -1,175 +1,69 @@
-<!-- banner -->
+![Steven Ponce - Data Visualization](https://raw.githubusercontent.com/poncest/poncest/main/icons/banner_04.png)
 
-![](https://github.com/poncest/poncest/blob/main/icons/banner_03.png)
+::: {align="center"}
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/stevenponce/) [![X](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](https://x.com/sponce1) [![Bluesky](https://img.shields.io/badge/Bluesky-0285FF?style=flat&logo=bluesky&logoColor=white)](https://bsky.app/profile/sponce1.bsky.social) [![Website](https://img.shields.io/badge/Website-4285F4?style=flat&logo=google-chrome&logoColor=white)](https://stevenponce.netlify.app/)
+:::
 
-<!-- social media buttons -->
+------------------------------------------------------------------------
 
-<h1 style="font-weight:normal" align="center">
+### About Me
 
- Hi there, I'm Steven :wave: 
+Data visualization practitioner focused on clear, effective storytelling with data. I work primarily in R and ggplot2, with a background in clinical trials and pharmaceutical research. Currently exploring functional programming, tidy evaluation, and interactive dashboards with Shiny.
 
-</h1>
+------------------------------------------------------------------------
 
-<div style="display: flex; justify-content: center; align-items: center; gap: 20px; margin-top: 10px; width: 100%;">
-  <a href="https://www.linkedin.com/in/stevenponce/" target="_blank">
-    <img src="https://github.com/poncest/poncest/blob/main/icons/LINKEDIN.svg" alt="LinkedIn" border="0" width="40" height="40" />
-  </a>
-  <a href="mailto:steven_ponce@yahoo.com" target="_blank">
-    <img src="https://github.com/poncest/poncest/blob/main/icons/MAIL.svg" alt="Email" border="0" width="40" height="40" />
-  </a>
-  <a href="https://twitter.com/sponce1" target="_blank">
-    <img src="https://github.com/poncest/poncest/blob/main/icons/TWITTER.svg" alt="Twitter" border="0" width="40" height="40" />
-  </a>
-  <a href="https://www.instagram.com/sponce11/" target="_blank">
-    <img src="https://github.com/poncest/poncest/blob/main/icons/IG.svg" alt="Instagram" border="0" width="40" height="40" />
-  </a>
-</div>
+## 📊 Data Visualization Challenges
 
-<!-- profile counter button -->
+I participate in several community-driven visualization challenges to practice and refine my skills.
 
-<h3 style="font-weight:normal" align="center">
+### [#TidyTuesday](https://github.com/poncest/tidytuesday)
 
-<img src="https://komarev.com/ghpvc/?username=poncest&amp;style=flat-square&amp;color=blue" alt="counter"/>
+Weekly data visualization challenge from the R4DS community. Real-world datasets, focusing on wrangling and visualization skills.
 
-</h3>
-</div>
+![TidyTuesday contribution heatmap showing weekly participation from 2022-2025](https://raw.githubusercontent.com/poncest/tidytuesday/main/Summary/tidytuesday_heatmap.png)
 
+### [#SWDchallenge](https://github.com/poncest/SWDchallenge)
 
-<!-- hello and about me text sections -->
+Monthly challenge from Storytelling with Data. Each month features a new topic—from specific chart types to storytelling techniques.
 
-<h3 align="center">
+![SWDchallenge contribution heatmap showing monthly participation from 2023-2025](https://raw.githubusercontent.com/poncest/SWDchallenge/main/summary/swdchallenge_heatmap.png)
 
-Data Science • Data Analysis • Data Visualization • Business Intelligence • #rstats • #python
+### [#30DayChartChallenge](https://github.com/poncest/30DayChartChallenge)
 
-</h3>
+Annual April event with daily prompts across five categories: comparisons, distributions, relationships, time series, and uncertainties.
 
-<h4 align="left">
+![30DayChartChallenge contribution heatmap showing daily participation in 2024-2025](https://raw.githubusercontent.com/poncest/30DayChartChallenge/main/summary/30daychartchallenge_heatmap.png)
 
-👨‍💻 I'm currently working on data visualization using rstats and ggplot2, and ML with tidymodels. <br><br> 📚 I'm currently learning functional programming and tidy eval
+### [#MakeoverMonday](https://github.com/poncest/MakeoverMonday)
 
-</h4>
+Weekly challenge focused on redesigning and improving existing visualizations.
 
-<br>
+![MakeoverMonday contribution heatmap showing weekly participation in 2025](https://raw.githubusercontent.com/poncest/MakeoverMonday/master/summary/makeovermonday_heatmap.png)
 
-<!-- Personal Projects Section -->
+------------------------------------------------------------------------
 
-<h2 align="left">
+## 🌐 R Shiny Apps
 
-Personal Projects
+Interactive dashboards built with R Shiny, showcasing data analysis across different domains.
 
-</h2>
+-   [**Pharma R&D Pipeline**](https://0l6jpd-steven-ponce.shinyapps.io/Pharma_R-D/) — Pharmaceutical research and development pipeline analysis
+-   [**Microsoft Financials**](https://0l6jpd-steven-ponce.shinyapps.io/Microsoft_financial_app/) — Financial metrics dashboard for Microsoft
+-   [**Apple ESG**](https://0l6jpd-steven-ponce.shinyapps.io/Apple_ESG/) — Environmental, Social, and Governance analysis for Apple
+-   [UK Train Operations](https://0l6jpd-steven-ponce.shinyapps.io/UK_train_operations/) — UK railway performance and operations analysis
+-   [Meteorite Landings](https://0l6jpd-steven-ponce.shinyapps.io/Meteorite_Landings/) — Global meteorite landing data exploration and mapping
 
+------------------------------------------------------------------------
 
-<!-- #TidyTuesday Challenge  -->
+## 📦 R Packages
 
-<h3 align="left">
+### [bobsburgersR](https://github.com/poncest/bobsburgersR)
 
-<a href="https://github.com/poncest/tidytuesday" target="_blank">#TidyTuesday Challenge</a>
+Data package providing episode ratings, character dialogues, and more from the Bob's Burgers TV show.
 
-</h3>
+------------------------------------------------------------------------
 
-<a href="https://github.com/poncest/tidytuesday" target="_blank"><img src="https://github.com/poncest/poncest/blob/main/cropped_img/tt_2023_04.png" alt="#TidyTuesday Challenge" width="24%"/></a> <a href="https://github.com/poncest/tidytuesday" target="_blank"><img src="https://github.com/poncest/poncest/blob/main/cropped_img/tt_2023_23.png" alt="#TidyTuesday Challenge" width="24%"/></a> <a href="https://github.com/poncest/tidytuesday" target="_blank"><img src="https://github.com/poncest/poncest/blob/main/cropped_img/tt_2023_24.png" alt="#TidyTuesday Challenge" width="24%"/></a> <a href="https://github.com/poncest/tidytuesday" target="_blank"><img src="https://github.com/poncest/poncest/blob/main/cropped_img/tt_2023_27.png" alt="#TidyTuesday Challenge" width="24%"/></a>
+## 📄 Publications
 
-Tidy Tuesday intends to provide a safe and supportive forum for individuals to practice their wrangling and data visualization skills independent of drawing conclusions. While we understand that the two are related, this practice focuses purely on building skills with real-world data.
+### [PHUSE RBQM QTLs](https://github.com/poncest/PHUSE_RBM_QTL)
 
-
-<!-- #SWDchallenge -->
-
-<h3 align="left">
-
-<a href="https://github.com/poncest/SWDchallenge" target="_blank">#SWDchallenge</a>
-
-</h3>
-
-<a href="https://github.com/poncest/SWDchallenge" target="_blank"><img src="https://github.com/poncest/poncest/blob/main/cropped_img/swd_01.png" alt="#SWDchallenge" width="24%"/></a> <a href="https://github.com/poncest/SWDchallenge" target="_blank"><img src="https://github.com/poncest/poncest/blob/main/cropped_img/swd_02.png" alt="#SWDchallenge" width="24%"/></a> <a href="https://github.com/poncest/SWDchallenge" target="_blank"><img src="https://github.com/poncest/poncest/blob/main/cropped_img/swd_03.png" alt="#SWDchallenge" width="24%"/></a> <a href="https://github.com/poncest/SWDchallenge" target="_blank"><img src="https://github.com/poncest/poncest/blob/main/cropped_img/swd_04.png" alt="#SWDchallenge" width="24%"/></a>
-
-The #SWDchallenge is a monthly challenge where you can practice and apply data visualization and storytelling skills. This is a safe space to try something new: test out a new tool, technique, or approach.
-
-
-<!-- #30DayChartChallenge -->
-
-<h3 align="left">
-
-<a href="https://github.com/poncest/30DayChartChallenge" target="_blank">#30DayChartChallenge</a>
-
-</h3>
-
-<a href="https://github.com/poncest/30DayChartChallenge" target="_blank"><img src="https://github.com/poncest/poncest/blob/main/cropped_img/30dcc_06.png" alt="#30DayChartChallenge" width="24%"/></a> <a href="https://github.com/poncest/30DayChartChallenge" target="_blank"><img src="https://github.com/poncest/poncest/blob/main/cropped_img/30dcc_12.png" alt="#30DayChartChallengee" width="24%"/></a> <a href="https://github.com/poncest/30DayChartChallenge" target="_blank"><img src="https://github.com/poncest/poncest/blob/main/cropped_img/30dcc_16.png" alt="#30DayChartChallenge" width="24%"/></a> <a href="https://github.com/poncest/30DayChartChallenge" target="_blank"><img src="https://github.com/poncest/poncest/blob/main/cropped_img/30dcc_29.png" alt="#30DayChartChallenge" width="24%"/></a>
-
-The #30DayChartChallenge is an annual community-driven event that takes place throughout the month of April. Each day, participants are prompted to create a visualization related to one of five categories: comparisons, distributions, relationships, time series, and uncertainties. Everyone is welcome to participate, regardless of the data source or tool used to create the visualizations.
-
-
-<!-- #B2VB -->
-
-<h3 align="left">
-
-<a href="https://github.com/poncest/BACK-2-VIZ-BASICS" target="_blank">#B2VB</a>
-
-</h3>
-
-<a href="https://github.com/poncest/BACK-2-VIZ-BASICS/blob/main/2024/week_02/2024_02.png" target="_blank"><img src="https://github.com/poncest/poncest/blob/main/cropped_img/b2vb_2024_02.png" alt="#B2VB" width="24%"/></a> <a href="https://github.com/poncest/BACK-2-VIZ-BASICS/blob/main/2024/week_05/2024_05.png" target="_blank"><img src="https://github.com/poncest/poncest/blob/main/cropped_img/b2vb_2024_05.png" alt="#B2VB" width="24%"/></a>
-
-A Tableau Community Project (#B2VB) that takes us back to our viz basics. Wherever you stand in your Tableau or Data Visualization Journey, this project is here to help you practice some of the basics to help you form or rebuild a solid foundation.
-
-
-<!-- R Packages -->
-
-<h2 align="left">
-
-R Packages
-
-</h2>
-
-
-<h3 align="left">
-
-<a href="https://github.com/poncest/bobsburgersR" target="_blank">bobsburgersR</a>
-
-</h3>
-
-<a href="https://github.com/poncest/bobsburgersR" target="_blank"><img src="https://github.com/poncest/poncest/blob/main/cropped_img/bobsburgersR.png" alt="bobsburgersR" width="24%"/></a>
-
-I created the `{bobsburgersR}` package, which provides easy access to data from the Bob's Burgers TV show. This package includes episode ratings, character dialogues, and more, making it perfect for fans who want to explore the show through data.
-
-
-<!-- Publications Section -->
-
-<h2 align="left">
-
-Publications
-
-</h2>
-
-
-<!-- PHUSE RBQM - QTL  -->
-
-<h3 align="left">
-
-<a href="https://github.com/poncest/PHUSE_RBM_QTL" target="_blank">PHUSE RBQM QTLs</a>
-
-</h3>
-
-<a href="https://github.com/poncest/PHUSE_RBM_QTL" target="_blank"><img src="https://github.com/poncest/poncest/blob/main/cropped_img/phuse_qtl.png" alt="PHUSE RBQM QTLs" width="24%"/></a>
-
-
-<!-- PLACEHOLDER Course Projects Section -->
-
-<h2 align="left">
-
-Course Related Projects
-
-</h2>
-
-
-<!-- Business Science University (BSU)  -->
-
-<h3 align="left">
-
-<a href="https://github.com/poncest/BSU" target="_blank">Business Science University (BSU)</a>
-
-</h3>
-
-<a href="https://github.com/poncest/tidytuesday" target="_blank"> <a href="https://rpubs.com/poncest/885397"> <img src="https://github.com/poncest/poncest/blob/main/cropped_img/bsu_segmentation.png" alt="Machine Learning: Company Segmentation" width="24%"/></a>
-
-Machine Learning: Company Segmentation.
-
+Quality Tolerance Limits visualization work for Risk-Based Quality Management in clinical trials.
