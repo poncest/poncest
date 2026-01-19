@@ -48,11 +48,12 @@ Weekly challenge focused on redesigning and improving existing visualizations.
 
 Interactive dashboards built with R Shiny, showcasing data analysis across different domains.
 
--   [**Pharma R&D Pipeline**](https://0l6jpd-steven-ponce.shinyapps.io/Pharma_R-D/) — Pharmaceutical research and development pipeline analysis
--   [**Microsoft Financials**](https://0l6jpd-steven-ponce.shinyapps.io/Microsoft_financial_app/) — Financial metrics dashboard for Microsoft
--   [**Apple ESG**](https://0l6jpd-steven-ponce.shinyapps.io/Apple_ESG/) — Environmental, Social, and Governance analysis for Apple
--   [UK Train Operations](https://0l6jpd-steven-ponce.shinyapps.io/UK_train_operations/) — UK railway performance and operations analysis
--   [Meteorite Landings](https://0l6jpd-steven-ponce.shinyapps.io/Meteorite_Landings/) — Global meteorite landing data exploration and mapping
+-   [**Clinical Trial Forecaster**](https://0l6jpd-steven-ponce.shinyapps.io/clinical-trial-forecaster/) — Trial duration prediction with validation-first methodology ([repo](https://github.com/poncest/clinical-trial-forecaster))
+-   [**Pharma R&D Pipeline**](https://0l6jpd-steven-ponce.shinyapps.io/Pharma_R-D/) — Pharmaceutical research and development pipeline analysis ([repo](https://github.com/poncest/Pharma_R-D))
+-   [**Microsoft Financials**](https://0l6jpd-steven-ponce.shinyapps.io/Microsoft_financial_app/) — Financial metrics dashboard for Microsoft ([repo](https://github.com/poncest/Microsoft_financial_app))
+-   [**Apple ESG**](https://0l6jpd-steven-ponce.shinyapps.io/Apple_ESG/) — Environmental, Social, and Governance analysis for Apple ([repo](https://github.com/poncest/Apple_ESG))
+-   [UK Train Operations](https://0l6jpd-steven-ponce.shinyapps.io/UK_train_operations/) — UK railway performance and operations analysis ([repo](https://github.com/poncest/UK_train_operations))
+-   [Meteorite Landings](https://0l6jpd-steven-ponce.shinyapps.io/Meteorite_Landings/) — Global meteorite landing data exploration and mapping ([repo](https://github.com/poncest/meteorite_landings))
 
 ------------------------------------------------------------------------
 
