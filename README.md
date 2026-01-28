@@ -48,6 +48,7 @@ Weekly challenge focused on redesigning and improving existing visualizations.
 
 Interactive dashboards built with R Shiny, showcasing data analysis across different domains.
 
+-   [**Launch Curve Forecaster**](https://0l6jpd-steven-ponce.shinyapps.io/launch_curve_forecaster/) — Governance-first oncology launch planning with revenue-at-risk analysis ([repo](https://github.com/poncest/launch-curve-forecaster))
 -   [**Clinical Trial Forecaster**](https://0l6jpd-steven-ponce.shinyapps.io/clinical-trial-forecaster/) — Trial duration prediction with validation-first methodology ([repo](https://github.com/poncest/clinical-trial-forecaster))
 -   [**Pharma R&D Pipeline**](https://0l6jpd-steven-ponce.shinyapps.io/Pharma_R-D/) — Pharmaceutical research and development pipeline analysis ([repo](https://github.com/poncest/Pharma_R-D))
 -   [**Microsoft Financials**](https://0l6jpd-steven-ponce.shinyapps.io/Microsoft_financial_app/) — Financial metrics dashboard for Microsoft ([repo](https://github.com/poncest/Microsoft_financial_app))
