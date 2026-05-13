@@ -34,7 +34,7 @@ Monthly challenge from Storytelling with Data. Each month features a new topic�
 
 Annual April event with daily prompts across five categories: comparisons, distributions, relationships, time series, and uncertainties.
 
-![30DayChartChallenge contribution heatmap showing daily participation in 2024-2025](https://raw.githubusercontent.com/poncest/30DayChartChallenge/main/summary/30daychartchallenge_heatmap.png)
+![30DayChartChallenge contribution heatmap showing daily participation in 2024-2026](https://raw.githubusercontent.com/poncest/30DayChartChallenge/main/summary/30daychartchallenge_heatmap.png)
 
 ### [#MakeoverMonday](https://github.com/poncest/MakeoverMonday)
 
@@ -48,13 +48,13 @@ Weekly challenge focused on redesigning and improving existing visualizations.
 
 Interactive dashboards built with R Shiny, showcasing data analysis across different domains.
 
--   [**Launch Curve Forecaster**](https://0l6jpd-steven-ponce.shinyapps.io/launch_curve_forecaster/) — Governance-first oncology launch planning with revenue-at-risk analysis ([repo](https://github.com/poncest/launch-curve-forecaster))
--   [**Clinical Trial Forecaster**](https://0l6jpd-steven-ponce.shinyapps.io/clinical-trial-forecaster/) — Trial duration prediction with validation-first methodology ([repo](https://github.com/poncest/clinical-trial-forecaster))
--   [**Pharma R&D Pipeline**](https://0l6jpd-steven-ponce.shinyapps.io/Pharma_R-D/) — Pharmaceutical research and development pipeline analysis ([repo](https://github.com/poncest/Pharma_R-D))
--   [**Microsoft Financials**](https://0l6jpd-steven-ponce.shinyapps.io/Microsoft_financial_app/) — Financial metrics dashboard for Microsoft ([repo](https://github.com/poncest/Microsoft_financial_app))
--   [**Apple ESG**](https://0l6jpd-steven-ponce.shinyapps.io/Apple_ESG/) — Environmental, Social, and Governance analysis for Apple ([repo](https://github.com/poncest/Apple_ESG))
--   [UK Train Operations](https://0l6jpd-steven-ponce.shinyapps.io/UK_train_operations/) — UK railway performance and operations analysis ([repo](https://github.com/poncest/UK_train_operations))
--   [Meteorite Landings](https://0l6jpd-steven-ponce.shinyapps.io/Meteorite_Landings/) — Global meteorite landing data exploration and mapping ([repo](https://github.com/poncest/meteorite_landings))
+- [**Launch Curve Forecaster**](https://0l6jpd-steven-ponce.shinyapps.io/launch_curve_forecaster/) — Governance-first oncology launch planning with revenue-at-risk analysis ([repo](https://github.com/poncest/launch-curve-forecaster))
+- [**Clinical Trial Forecaster**](https://0l6jpd-steven-ponce.shinyapps.io/clinical-trial-forecaster/) — Trial duration prediction with validation-first methodology ([repo](https://github.com/poncest/clinical-trial-forecaster))
+- [**Pharma R&D Pipeline**](https://0l6jpd-steven-ponce.shinyapps.io/Pharma_R-D/) — Pharmaceutical research and development pipeline analysis ([repo](https://github.com/poncest/Pharma_R-D))
+- [**Microsoft Financials**](https://0l6jpd-steven-ponce.shinyapps.io/Microsoft_financial_app/) — Financial metrics dashboard for Microsoft ([repo](https://github.com/poncest/Microsoft_financial_app))
+- [**Apple ESG**](https://0l6jpd-steven-ponce.shinyapps.io/Apple_ESG/) — Environmental, Social, and Governance analysis for Apple ([repo](https://github.com/poncest/Apple_ESG))
+- [UK Train Operations](https://0l6jpd-steven-ponce.shinyapps.io/UK_train_operations/) — UK railway performance and operations analysis ([repo](https://github.com/poncest/UK_train_operations))
+- [Meteorite Landings](https://0l6jpd-steven-ponce.shinyapps.io/Meteorite_Landings/) — Global meteorite landing data exploration and mapping ([repo](https://github.com/poncest/meteorite_landings))
 
 ------------------------------------------------------------------------
 
