@@ -10,7 +10,34 @@
 
 ### About Me
 
-Data visualization practitioner focused on clear, effective storytelling with data. I work primarily in R and ggplot2, with a background in clinical trials and pharmaceutical research. Currently exploring functional programming, tidy evaluation, and interactive dashboards with Shiny.
+By day, I work in clinical trial risk analytics. Outside work, I build independent data projects in R using public data: reproducible analytical pipelines, editorial intelligence briefings and Shiny decision-support apps. I also take part in weekly community visualization challenges. Every published chart comes with its code, and views here are my own.
+
+------------------------------------------------------------------------
+
+## ⭐ Featured Projects
+
+### [OCTID: Primary Endpoint Strategies in Late-Stage Oncology](https://octid.netlify.app/)
+
+An intelligence briefing on 2,391 active Phase 3 and Phase 2/3 oncology trials from a fixed ClinicalTrials.gov snapshot: how primary endpoint strategies differ by indication and sponsor type. Validated hybrid classifier, frozen outputs, and a public repository that reproduces the site, the export and the validation results.
+
+[Briefing](https://octid.netlify.app/) · [Case study](https://stevenponce.netlify.app/projects/standalone_visualizations/sa_2026-12-03.html) · [Repo](https://github.com/poncest/octid)
+
+### [Launch Curve Forecaster](https://0l6jpd-steven-ponce.shinyapps.io/launch_curve_forecaster/)
+
+Governance-first oncology launch planning with revenue-at-risk analysis.
+
+[App](https://0l6jpd-steven-ponce.shinyapps.io/launch_curve_forecaster/) · [Case study](https://stevenponce.netlify.app/projects/standalone_visualizations/sa_2026-01-28.html) · [Repo](https://github.com/poncest/launch-curve-forecaster)
+
+### [Clinical Trial Forecaster](https://0l6jpd-steven-ponce.shinyapps.io/clinical-trial-forecaster/)
+
+Trial duration prediction with a validation-first methodology.
+
+[App](https://0l6jpd-steven-ponce.shinyapps.io/clinical-trial-forecaster/) · [Case study](https://stevenponce.netlify.app/projects/standalone_visualizations/sa_2026-01-19.html) · [Repo](https://github.com/poncest/clinical-trial-forecaster)
+
+### More projects
+
+- [The Changing Shape of Hot-Air Balloon Accidents](https://balloon-accidents.netlify.app/) — Interactive story on what NTSB records can and cannot show about balloon size and safety ([case study](https://stevenponce.netlify.app/projects/standalone_visualizations/sa_2026-11-11.html) · [repo](https://github.com/poncest/balloon-accidents-story))
+- All projects and case studies: [stevenponce.netlify.app/projects](https://stevenponce.netlify.app/projects.html)
 
 ------------------------------------------------------------------------
 
@@ -44,17 +71,18 @@ Weekly challenge focused on redesigning and improving existing visualizations.
 
 ------------------------------------------------------------------------
 
-## 🌐 R Shiny Apps
+## 🌐 Earlier R Shiny Apps
 
-Interactive dashboards built with R Shiny, showcasing data analysis across different domains.
+<details>
+<summary>Earlier dashboards built with R Shiny (click to expand)</summary>
 
-- [**Launch Curve Forecaster**](https://0l6jpd-steven-ponce.shinyapps.io/launch_curve_forecaster/) — Governance-first oncology launch planning with revenue-at-risk analysis ([repo](https://github.com/poncest/launch-curve-forecaster))
-- [**Clinical Trial Forecaster**](https://0l6jpd-steven-ponce.shinyapps.io/clinical-trial-forecaster/) — Trial duration prediction with validation-first methodology ([repo](https://github.com/poncest/clinical-trial-forecaster))
-- [**Pharma R&D Pipeline**](https://0l6jpd-steven-ponce.shinyapps.io/Pharma_R-D/) — Pharmaceutical research and development pipeline analysis ([repo](https://github.com/poncest/Pharma_R-D))
-- [**Microsoft Financials**](https://0l6jpd-steven-ponce.shinyapps.io/Microsoft_financial_app/) — Financial metrics dashboard for Microsoft ([repo](https://github.com/poncest/Microsoft_financial_app))
-- [**Apple ESG**](https://0l6jpd-steven-ponce.shinyapps.io/Apple_ESG/) — Environmental, Social, and Governance analysis for Apple ([repo](https://github.com/poncest/Apple_ESG))
-- [UK Train Operations](https://0l6jpd-steven-ponce.shinyapps.io/UK_train_operations/) — UK railway performance and operations analysis ([repo](https://github.com/poncest/UK_train_operations))
-- [Meteorite Landings](https://0l6jpd-steven-ponce.shinyapps.io/Meteorite_Landings/) — Global meteorite landing data exploration and mapping ([repo](https://github.com/poncest/meteorite_landings))
+- [Pharma R&D Pipeline](https://0l6jpd-steven-ponce.shinyapps.io/Pharma_R-D/) — Pharmaceutical R&D pipeline analysis ([repo](https://github.com/poncest/Pharma_R-D))
+- [Microsoft Financials](https://0l6jpd-steven-ponce.shinyapps.io/Microsoft_financial_app/) — Financial metrics dashboard ([repo](https://github.com/poncest/Microsoft_financial_app))
+- [Apple ESG](https://0l6jpd-steven-ponce.shinyapps.io/Apple_ESG/) — Environmental, Social, and Governance analysis ([repo](https://github.com/poncest/Apple_ESG))
+- [UK Train Operations](https://0l6jpd-steven-ponce.shinyapps.io/UK_train_operations/) — UK railway performance analysis ([repo](https://github.com/poncest/UK_train_operations))
+- [Meteorite Landings](https://0l6jpd-steven-ponce.shinyapps.io/Meteorite_Landings/) — Global meteorite landing exploration ([repo](https://github.com/poncest/meteorite_landings))
+
+</details>
 
 ------------------------------------------------------------------------
 
